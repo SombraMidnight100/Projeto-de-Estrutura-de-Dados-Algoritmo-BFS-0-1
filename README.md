@@ -25,12 +25,67 @@ O **0-1 BFS** encontra o caminho de menor custo entre um vértice de origem e um
 ├── grafo.h / .c     # TAD Grafo (Lista de Adjacência), algoritmo bfs_01 e ResultadoBFS
 ├── deque.h / .c     # TAD Deque (Lista Duplamente Encadeada com push_front/push_back/pop_front)
 └── entrada.txt      # Arquivo de exemplo para testes via redirecionamento
-
+```
 ---
 
 ## Como Compilar e Executar
-Pré-requisitos
 
-- Compilador C compatível com C11 (gcc, clang ou MSVC)
+### 1. Clonar o repositório
+```bash
+git clone [https://github.com/SombraMidnight100/Projeto-de-Estrutura-de-Dados-Algoritmo-BFS-0-1.git](https://github.com/SombraMidnight100/Projeto-de-Estrutura-de-Dados-Algoritmo-BFS-0-1.git)
+cd Projeto-de-Estrutura-de-Dados-Algoritmo-BFS-0-1
+```
 
-- CMake (versão 3.10 ou superior)
+## 2. Compilar com CMake
+
+```comando
+cmake -B build
+cmake --build build
+```
+
+## 3. Executar utilizando o arquivo **entrada.txt**
+
+- Linux / macOS / Git Bash:
+
+```bash
+./build/bfs_01 < entrada.txt
+```
+
+- Windows (CMD):
+
+```DOS
+.\build\Release\bfs_01.exe < entrada.txt
+```
+
+- Windows (PowerShell):
+
+```PowerShell
+Get-Content entrada.txt | .\build\Release\bfs_01.exe
+```
+
+---
+
+## Formato da Entrada e Saída
+
+```Exemplo de entrada.txt
+5 6
+0 1 0
+0 2 1
+1 3 1
+1 2 0
+2 4 0
+3 4 1
+0 4
+```
+- Linha 1: V E — quantidade de vértices (indexados de 0 a V - 1) e quantidade de arestas.
+
+- Próximas E linhas: u v w — aresta direcionada de u para v com peso w (0 ou 1).
+
+- Última linha: origem destino — vértices inicial e final da busca.
+
+**Saída esperada para o exemplo acima:**
+
+```
+Menor custo de 0 ate 4: 0
+Caminho: 0 -> 1 -> 2 -> 4
+```
