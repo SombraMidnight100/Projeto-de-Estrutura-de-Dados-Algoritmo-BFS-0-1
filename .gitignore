@@ -1,0 +1,15 @@
+# Pastas de build do CMake
+build/
+cmake-build-*/
+
+# Executáveis e arquivos objeto compilados
+*.o
+*.obj
+*.exe
+*.out
+bfs_01
+
+# Arquivos gerados por IDEs
+.vscode/
+.idea/
+compile_commands.json
