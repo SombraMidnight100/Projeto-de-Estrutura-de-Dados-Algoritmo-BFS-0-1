@@ -1,12 +1,16 @@
-# Algoritmo 0-1 BFS em C (TAD)
+# Projeto de Estrutura de Dados
 
-Implementação eficiente do algoritmo **0-1 BFS** (*Breadth-First Search* em grafos com pesos binários `0` ou `1`) escrita em **C puro (C11)**, sem bibliotecas externas, organizada sob o paradigma de **Tipos Abstratos de Dados (TADs)** e configurada com **CMake**.
+Nome: Ilay Gonçalves Vieira Alves
+Matrícula: 20250019170
+Algoritmo Escolhido: BFS 0-1
+
+Implementação eficiente do algoritmo **BFS 0-1** (*Breadth-First Search* em grafos com pesos binários `0` ou `1`) escrita em **C puro (C11)**, sem bibliotecas externas, organizada sob o paradigma de **Tipos Abstratos de Dados (TADs)** e configurada com **CMake**.
 
 ---
 
 ## Sobre o Algoritmo
 
-O **0-1 BFS** encontra o caminho de menor custo entre um vértice de origem e um de destino em grafos direcionados cujas arestas possuem peso exclusivamente `0` ou `1`.
+O **BFS 0-1** encontra o caminho de menor custo entre um vértice de origem e um de destino em grafos direcionados cujas arestas possuem peso exclusivamente `0` ou `1`.
 
 * **Ideia principal:** Substitui a fila de prioridade (*Min-Heap*) do algoritmo de Dijkstra por uma fila de duas pontas (**Deque**).
 * **Regra de inserção:**
