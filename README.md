@@ -25,3 +25,12 @@ O **0-1 BFS** encontra o caminho de menor custo entre um vértice de origem e um
 ├── grafo.h / .c     # TAD Grafo (Lista de Adjacência), algoritmo bfs_01 e ResultadoBFS
 ├── deque.h / .c     # TAD Deque (Lista Duplamente Encadeada com push_front/push_back/pop_front)
 └── entrada.txt      # Arquivo de exemplo para testes via redirecionamento
+
+---
+
+## Como Compilar e Executar
+Pré-requisitos
+
+- Compilador C compatível com C11 (gcc, clang ou MSVC)
+
+- CMake (versão 3.10 ou superior)
